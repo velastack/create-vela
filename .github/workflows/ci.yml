@@ -19,10 +19,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # 22.17 is the floor: vela (the only dependency) requires it, and so does
-        # SvelteKit 3. There is no build step here, so `engines` is a claim this
-        # matrix can actually check; 20 was dropped because vela cannot run there.
-        node-version: ['22.17', 24]
+        # 24.22 is the floor: vela (the only dependency) requires it. There is no
+        # build step here, so `engines` is a claim this matrix can actually
+        # check; 22 was dropped because vela no longer supports it.
+        node-version: ['24.22', 26]
 
     steps:
       - uses: actions/checkout@v7
